@@ -9,9 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hackernoon/pixel-icon-library": "^1.1.0",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "simple-icons": "^16.42.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
