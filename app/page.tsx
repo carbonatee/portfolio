@@ -75,6 +75,19 @@ const ibeam = cursor(
 const globalCss = `
   :root { --bg: #000000; --fg: #ededea; --muted: #a8a49c; --card: #141413; }
   :root[data-theme="light"] { --bg: #f4f4f2; --fg: #171716; --muted: #5c5954; --card: #ffffff; color-scheme: light; }
+  /* slim scrollbar that follows the theme */
+  :root { color-scheme: dark; }
+  :root[data-theme="light"] { color-scheme: light; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--fg) 22%, var(--bg));
+    border: 3px solid var(--bg); border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--fg) 45%, var(--bg)); }
+  @supports not selector(::-webkit-scrollbar) {
+    html { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--fg) 25%, var(--bg)) var(--bg); }
+  }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
   html, html * { cursor: ${arrow} !important; }
   html body :is(h1, h2, h3, p), html body :is(h1, h2, h3, p) * { cursor: ${ibeam} !important; }
