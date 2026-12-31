@@ -618,7 +618,7 @@ export default function HomeHero() {
 
           <div>
             <p style={delay(1150)} className="rise text-base leading-relaxed text-(--muted) md:text-xl">
-              web developer who also does competitive programming and video editing.
+              16, high schooler, web developer who also does competitive programming and video editing.
               currently i have{" "}
               <Link href="" className="text-(--fg) underline decoration-[#55524c] underline-offset-4">
                 no real projects
